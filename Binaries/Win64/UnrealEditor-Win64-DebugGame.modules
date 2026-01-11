@@ -1,0 +1,8 @@
+{
+	"BuildId": "43139311",
+	"Modules": 
+	{
+		"R1": "UnrealEditor-R1-Win64-DebugGame.dll",
+		"R1Editor": "UnrealEditor-R1Editor-Win64-DebugGame.dll"
+	}
+}

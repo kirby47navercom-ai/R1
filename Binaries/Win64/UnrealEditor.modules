@@ -1,0 +1,8 @@
+{
+	"BuildId": "43139311",
+	"Modules": 
+	{
+		"R1": "UnrealEditor-R1.dll",
+		"R1Editor": "UnrealEditor-R1Editor.dll"
+	}
+}
